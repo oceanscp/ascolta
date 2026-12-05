@@ -1,6 +1,8 @@
 const encode = new TextEncoder();
 const passwordIterations = 600000;
 export const envelopeVersion = 1;
+// Public, built-in access code: the book is protected by the password alone.
+export const OPEN_ACCESS = 'LrIDgU31undNNBwOyA_DLKnawhpjuLVXz5QKZU2uPKo';
 export const freshBytes = length => crypto.getRandomValues(new Uint8Array(length));
 
 export function base64url(bytes) {
